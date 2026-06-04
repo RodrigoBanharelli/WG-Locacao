@@ -1,0 +1,180 @@
+/* ============================================================
+   BASE.CSS — Reset, variáveis de cores, utilitários e animações
+   WG Locação de Máquinas e Equipamentos
+   ============================================================ */
+
+/* --- Reset geral: remove margens, paddings e herda box-sizing --- */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* --- Rolagem suave ao clicar em âncoras (#secao) --- */
+html { scroll-behavior: smooth; }
+
+/* --- Fonte padrão e cor de texto --- */
+body { font-family: 'Inter', sans-serif; color: #1F2937; background: #fff; }
+
+/* --- Imagens nunca ultrapassam o contêiner pai --- */
+img { display: block; max-width: 100%; }
+
+/* --- Links sem sublinhado por padrão --- */
+a { text-decoration: none; color: inherit; }
+
+/* --- Remove marcadores de lista --- */
+ul { list-style: none; }
+
+
+/* ============================================================
+   VARIÁVEIS DE COR — usadas em todo o projeto via var(--nome)
+   ============================================================ */
+:root {
+  --blue:    #1565C0;   /* Azul principal da marca */
+  --blue-d:  #0D47A1;   /* Azul escuro (hover) */
+  --blue-dk: #0a2e6b;   /* Azul muito escuro (topbar) */
+  --amber:   #F59E0B;   /* Âmbar / destaque (CTAs) */
+  --amber-d: #D97706;   /* Âmbar escuro (hover) */
+  --dark:    #1F2937;   /* Texto principal */
+  --gray:    #F9FAFB;   /* Fundo de seções alternadas */
+  --muted:   #6B7280;   /* Texto secundário / descrições */
+  --green:   #25D366;   /* Verde WhatsApp */
+  --radius:  14px;      /* Borda arredondada padrão dos cards */
+}
+
+
+/* ============================================================
+   UTILITÁRIOS — classes reutilizáveis em todo o HTML
+   ============================================================ */
+
+/* Centraliza o conteúdo com largura máxima e padding lateral */
+.container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+/* Classe base para todos os botões */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  border-radius: 50px;
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+  transition: transform .2s, box-shadow .2s, background .2s;
+}
+.btn:hover { transform: translateY(-2px); }
+
+/* Botão âmbar — principal CTA */
+.btn-amber  { background: var(--amber); color: #fff; padding: 14px 32px; font-size: .95rem; }
+.btn-amber:hover { background: var(--amber-d); box-shadow: 0 8px 24px rgba(245,158,11,.35); }
+
+/* Botão contorno branco — usado sobre fundos escuros */
+.btn-outline { background: transparent; border: 2px solid rgba(255,255,255,.7); color: #fff; padding: 13px 32px; font-size: .95rem; }
+.btn-outline:hover { background: rgba(255,255,255,.12); }
+
+/* Botão azul sólido */
+.btn-blue { background: var(--blue); color: #fff; padding: 13px 28px; font-size: .9rem; }
+.btn-blue:hover { background: var(--blue-d); box-shadow: 0 8px 24px rgba(21,101,192,.3); }
+
+/* Botão verde WhatsApp */
+.btn-wa { background: var(--green); color: #fff; padding: 13px 28px; font-size: .9rem; }
+.btn-wa:hover { background: #20b558; box-shadow: 0 8px 24px rgba(37,211,102,.3); }
+
+/* Botão "Saiba mais" — contorno azul que preenche no hover */
+.btn-saiba {
+  background: transparent;
+  border: 2px solid var(--blue);
+  color: var(--blue);
+  padding: 9px 22px;
+  font-size: .85rem;
+  border-radius: 50px;
+  cursor: pointer;
+  font-family: inherit;
+  font-weight: 700;
+  transition: all .2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.btn-saiba:hover { background: var(--blue); color: #fff; }
+
+/* Pequena etiqueta acima dos títulos de seção (ex: "NOSSOS NÚMEROS") */
+.section-tag {
+  display: inline-block;
+  color: var(--blue);
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+/* Título principal de cada seção */
+.section-title {
+  font-size: clamp(1.6rem, 3vw, 2.4rem); /* Responsivo: mínimo 1.6rem, máximo 2.4rem */
+  font-weight: 800;
+  color: var(--dark);
+  line-height: 1.25;
+}
+
+/* Subtítulo descritivo abaixo do título */
+.section-sub { color: var(--muted); font-size: 1.05rem; margin-top: 10px; }
+
+/* Centraliza texto */
+.text-center { text-align: center; }
+
+/* Texto com gradiente azul (usado em palavras de destaque) */
+.gradient-text {
+  background: linear-gradient(135deg, #1565C0, #42A5F5);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+
+/* ============================================================
+   ANIMAÇÕES DE ENTRADA AO ROLAR (Scroll Reveal)
+   Controlado pelo IntersectionObserver em animacoes.js
+   ============================================================ */
+
+/* Estado inicial: invisível e deslocado para baixo */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity .65s ease, transform .65s ease;
+}
+
+/* Variante: entra da esquerda */
+[data-reveal="left"]  { transform: translateX(-36px); }
+
+/* Variante: entra da direita */
+[data-reveal="right"] { transform: translateX(36px); }
+
+/* Estado final: visível na posição original */
+[data-reveal].visible { opacity: 1 !important; transform: none !important; }
+
+
+/* ============================================================
+   KEYFRAMES — animações CSS reutilizáveis
+   ============================================================ */
+
+/* Ponto pulsante no badge do hero */
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%       { opacity: .5; transform: scale(1.3); }
+}
+
+/* Seta de "Role" no hero — sobe e desce */
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(6px); }
+}
+
+/* Efeito brilho (shimmer) nos botões CTA âmbar */
+@keyframes shimmer {
+  0%   { background-position: -200% center; }
+  100% { background-position:  200% center; }
+}
+
+/* Anel pulsante do botão WhatsApp flutuante */
+@keyframes pulse-wa {
+  0%  { transform: scale(1);   opacity: .6; }
+  70% { transform: scale(1.2); opacity: 0;  }
+  100%{ opacity: 0; }
+}

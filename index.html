@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="WG Locação de Máquinas e Equipamentos — Tapumes metálicos, cortes e furos diamantados. Grande São Paulo. +10 anos de mercado." />
+  <title>WG Locação — Máquinas e Equipamentos</title>
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Estilos do projeto -->
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/layout.css" />
+  <link rel="stylesheet" href="assets/css/secoes.css" />
+  <link rel="stylesheet" href="assets/css/modal.css" />
+  <link rel="stylesheet" href="assets/css/formulario.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       TOPBAR — Faixa superior com redes sociais e contatos
+       Visível apenas em desktop (oculta em mobile via CSS)
+       ============================================================ -->
+  <div id="topbar">
+    <div class="container">
+      <div class="topbar-left">
+        <a href="https://facebook.com/WGLocacao" target="_blank" rel="noopener noreferrer">
+          <svg width="13" height="13" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.97h-1.514c-1.491 0-1.956.93-1.956 1.886v2.277h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/></svg>
+          Facebook
+        </a>
+        <a href="https://instagram.com/wglocacaomaquinasequipamentos" target="_blank" rel="noopener noreferrer">
+          <svg width="13" height="13" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          Instagram
+        </a>
+      </div>
+      <div class="topbar-right">
+        <a href="tel:+551147867691">
+          <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+          (11) 4786-7691
+        </a>
+        <a href="https://wa.me/5511980797832" target="_blank" rel="noopener noreferrer">
+          <svg width="12" height="12" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.123.553 4.116 1.522 5.847L.057 23.882a.5.5 0 00.606.63l6.208-1.628A11.93 11.93 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.8 9.8 0 01-5.001-1.369l-.36-.214-3.683.966.984-3.595-.234-.37A9.818 9.818 0 1112 21.818z"/></svg>
+          (11) 98079-7832
+        </a>
+        <a href="mailto:atendimento@wglocacao.com.br">
+          <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          atendimento@wglocacao.com.br
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       HEADER — Barra de navegação fixa no topo
+       ============================================================ -->
+  <header id="header">
+    <div class="container">
+
+      <!-- Logo: ícone WG + nome -->
+      <a href="#" class="logo">
+        <div class="logo-badge">WG</div>
+        <span class="logo-name">WG Locação</span>
+      </a>
+
+      <!-- Menu desktop -->
+      <nav id="nav">
+        <a href="#">Início</a>
+        <a href="#sobre">Sobre a Empresa</a>
+        <a href="#services">Serviços</a>
+        <a href="#equipamentos">Equipamentos</a>
+        <a href="#furos">Cortes e Furos</a>
+        <a href="#orcamento">Fale Conosco</a>
+      </nav>
+
+      <!-- Botão CTA com shimmer -->
+      <button class="btn-cta" onclick="document.getElementById('orcamento').scrollIntoView({behavior:'smooth'})">
+        Solicitar Orçamento
+      </button>
+
+      <!-- Botão hambúrguer (mobile) -->
+      <button class="hamburger" id="ham" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Menu mobile expandido -->
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#">Início</a>
+      <a href="#sobre">Sobre a Empresa</a>
+      <a href="#services">Serviços</a>
+      <a href="#equipamentos">Equipamentos</a>
+      <a href="#furos">Cortes e Furos</a>
+      <a href="#orcamento">Fale Conosco</a>
+      <button class="btn-cta" onclick="document.getElementById('orcamento').scrollIntoView({behavior:'smooth'});document.getElementById('mobile-menu').classList.remove('open');document.getElementById('ham').classList.remove('open')">
+        Solicitar Orçamento
+      </button>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       HERO — Seção principal com imagem de fundo e CTAs
+       ============================================================ -->
+  <section id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-blob hero-blob1"></div>
+    <div class="hero-blob hero-blob2"></div>
+
+    <div class="hero-content">
+      <!-- Badge superior -->
+      <div class="hero-badge">
+        <span class="hero-badge-dot"></span>
+        +10 Anos de Mercado &bull; Grande São Paulo
+      </div>
+
+      <!-- Título com palavra rotativa (trocada via hero.js) -->
+      <h1 class="hero-title">
+        Locação de <span class="hero-word" id="hero-word">Betoneiras</span><br>
+        para Construção Civil
+      </h1>
+
+      <p class="hero-sub">
+        Tapumes metálicos, cortes e furos diamantados — há mais de 10 anos
+        atendendo toda a Grande São Paulo.
+      </p>
+
+      <!-- Botões de ação -->
+      <div class="hero-btns">
+        <button class="btn btn-amber" onclick="document.getElementById('orcamento').scrollIntoView({behavior:'smooth'})">
+          <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          Solicitar Orçamento Grátis
+        </button>
+        <a href="https://wa.me/5511980797832" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+          <svg width="17" height="17" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.123.553 4.116 1.522 5.847L.057 23.882a.5.5 0 00.606.63l6.208-1.628A11.93 11.93 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.8 9.8 0 01-5.001-1.369l-.36-.214-3.683.966.984-3.595-.234-.37A9.818 9.818 0 1112 21.818z"/></svg>
+          Chamar no WhatsApp
+        </a>
+      </div>
+
+      <!-- Contatos rápidos -->
+      <div class="hero-contacts">
+        <a href="tel:+551147867691">
+          <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+          (11) 4786-7691
+        </a>
+        <span class="hero-sep"></span>
+        <a href="https://wa.me/5511980797832" target="_blank" rel="noopener noreferrer">
+          <svg width="13" height="13" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.123.553 4.116 1.522 5.847L.057 23.882a.5.5 0 00.606.63l6.208-1.628A11.93 11.93 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.8 9.8 0 01-5.001-1.369l-.36-.214-3.683.966.984-3.595-.234-.37A9.818 9.818 0 1112 21.818z"/></svg>
+          (11) 98079-7832
+        </a>
+        <span class="hero-sep"></span>
+        <span>Seg–Sex 8h–18h &bull; Sáb 8h–12h</span>
+      </div>
+    </div>
+
+    <!-- Indicador de scroll -->
+    <a href="#stats" class="hero-scroll">
+      ROLE
+      <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+    </a>
+  </section>
+
+  <!-- ============================================================
+       STATS — Diferenciais com contadores animados
+       ============================================================ -->
+  <section id="stats">
+    <div class="container">
+      <div class="stats-header text-center" data-reveal>
+        <span class="section-tag">Nossos Números</span>
+        <h2 class="section-title">Por que escolher a <span class="gradient-text">WG Locação</span>?</h2>
+        <p class="section-sub">Qualidade, confiança e agilidade em cada locação.</p>
+      </div>
+      <div class="stats-grid">
+
+        <div class="stat-card" data-reveal data-delay="0">
+          <div class="stat-icon"><svg viewBox="0 0 24 24"><path d="M12 15l-8.5 5 2.5-9L1 6h9l2-6 2 6h9l-5 5 2.5 9z"/></svg></div>
+          <div class="stat-num"><span class="stat-n" data-count="10">0</span><span class="stat-s">+</span></div>
+          <div class="stat-label">Anos de Mercado</div>
+          <div class="stat-desc">Experiência sólida e clientes fiéis em toda a Grande SP.</div>
+        </div>
+
+        <div class="stat-card" data-reveal data-delay="100">
+          <div class="stat-icon"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg></div>
+          <div class="stat-num"><span class="stat-n" data-count="30">0</span><span class="stat-s">+</span></div>
+          <div class="stat-label">Tipos de Equipamentos</div>
+          <div class="stat-desc">Amplo catálogo para obras de todos os portes.</div>
+        </div>
+
+        <div class="stat-card" data-reveal data-delay="200">
+          <div class="stat-icon"><svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+          <div class="stat-num"><span class="stat-n" data-count="98">0</span><span class="stat-s">%</span></div>
+          <div class="stat-label">Satisfação dos Clientes</div>
+          <div class="stat-desc">Atendimento ágil, personalizado e no prazo.</div>
+        </div>
+
+        <div class="stat-card" data-reveal data-delay="300">
+          <div class="stat-icon"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div class="stat-num"><span class="stat-n" data-count="50">0</span><span class="stat-s">+</span></div>
+          <div class="stat-label">Cidades Atendidas</div>
+          <div class="stat-desc">Grande SP, Grande ABC e interior do estado.</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SERVIÇOS — 3 cards com imagem de fundo
+       ============================================================ -->
+  <section id="services">
+    <div class="container">
+      <div class="text-center" style="margin-bottom:52px" data-reveal>
+        <span class="section-tag">O que fazemos</span>
+        <h2 class="section-title">Nossos Serviços</h2>
+        <p class="section-sub">Soluções completas para a construção civil.</p>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card" data-reveal data-delay="0">
+          <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=800&q=80" alt="Tapumes Metálicos" loading="lazy"/>
+          <div class="service-overlay"></div>
+          <div class="service-body">
+            <h3>Tapumes Metálicos</h3>
+            <p class="service-desc">Chapas galvanizadas de perfil trapezoidal para isolamento profissional de canteiros e eventos.</p>
+            <a href="https://wa.me/5511980797832?text=Ol%C3%A1!%20Interesse%20em%20tapumes%20met%C3%A1licos." target="_blank" rel="noopener noreferrer" class="service-btn">Solicitar orçamento ›</a>
+          </div>
+        </div>
+
+        <div class="service-card" data-reveal data-delay="120">
+          <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=800&q=80" alt="Cortes e Furos em Concreto" loading="lazy"/>
+          <div class="service-overlay"></div>
+          <div class="service-body">
+            <h3>Cortes e Furos em Concreto</h3>
+            <p class="service-desc">Serviços diamantados de alta precisão com broca tubular, baixa vibração e acabamento perfeito.</p>
+            <a href="https://wa.me/5511980797832?text=Ol%C3%A1!%20Interesse%20em%20cortes%20e%20furos%20em%20concreto." target="_blank" rel="noopener noreferrer" class="service-btn">Solicitar orçamento ›</a>
+          </div>
+        </div>
+
+        <div class="service-card" data-reveal data-delay="240">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80" alt="Máquinas e Equipamentos" loading="lazy"/>
+          <div class="service-overlay"></div>
+          <div class="service-body">
+            <h3>Máquinas e Equipamentos</h3>
+            <p class="service-desc">Mais de 30 tipos: betoneiras, compactadores, andaimes, geradores e muito mais.</p>
+            <a href="#equipamentos" class="service-btn">Ver catálogo ›</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       EQUIPAMENTOS — 6 principais + botão "Ver todos"
+       Os cards são gerados dinamicamente por equipamentos.js
+       ============================================================ -->
+  <section id="equipamentos">
+    <div class="container">
+      <div class="text-center" style="margin-bottom:52px" data-reveal>
+        <span class="section-tag">Catálogo</span>
+        <h2 class="section-title">Máquinas e Equipamentos</h2>
+        <p class="section-sub">Clique em <strong>Saiba mais</strong> para ver especificações completas.</p>
+      </div>
+
+      <!-- Grade dos 6 principais (sempre visível) -->
+      <div class="eq-grid" id="eq-grid-main"></div>
+
+      <!-- Grade dos demais (oculta até clicar "Ver todos") -->
+      <div class="eq-grid" id="eq-grid-extra" style="display:none"></div>
+
+      <!-- Botão expandir/recolher -->
+      <div class="eq-center" style="margin-top:12px" data-reveal>
+        <button id="btn-ver-todos" class="btn btn-blue" style="font-size:.95rem;padding:14px 36px">
+          Ver todos os equipamentos
+          <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       MODAL — Exibido ao clicar em "Saiba mais" num card
+       Preenchido dinamicamente por modal.js
+       ============================================================ -->
+  <div id="modal-bg" role="dialog" aria-modal="true">
+    <div id="modal-box">
+      <div class="modal-header">
+        <img id="modal-img" src="" alt=""/>
+        <div class="modal-header-grad"></div>
+        <span class="modal-badge" id="modal-cat"></span>
+        <button class="modal-close" id="modal-close" aria-label="Fechar modal">✕</button>
+      </div>
+      <div class="modal-body">
+        <h2 class="modal-title" id="modal-title"></h2>
+        <p class="modal-desc" id="modal-desc"></p>
+        <div class="modal-specs" id="modal-specs"></div>
+        <div class="modal-actions">
+          <a id="modal-wa" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa">
+            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.123.553 4.116 1.522 5.847L.057 23.882a.5.5 0 00.606.63l6.208-1.628A11.93 11.93 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.8 9.8 0 01-5.001-1.369l-.36-.214-3.683.966.984-3.595-.234-.37A9.818 9.818 0 1112 21.818z"/></svg>
+            Solicitar Orçamento
+          </a>
+          <button onclick="fecharModal()" class="btn" style="background:#F3F4F6;color:#374151;padding:13px 24px">Fechar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       SOBRE — Foto + texto com diferenciais
+       ============================================================ -->
+  <section id="sobre" style="padding:80px 0;background:var(--gray);overflow:hidden">
+    <div class="container">
+      <div class="sobre-grid">
+
+        <!-- Coluna esquerda: imagem com badge flutuante -->
+        <div class="sobre-img-wrap" data-reveal="left">
+          <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=900&q=80" alt="Equipe WG Locação em obra" loading="lazy"/>
+          <div class="sobre-img-grad"></div>
+          <div class="sobre-badge">
+            <div class="sobre-badge-icon">WG</div>
+            <div>
+              <strong style="display:block;font-size:.88rem;color:var(--dark)">+10 anos</strong>
+              <span style="font-size:.72rem;color:var(--muted)">de excelência</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coluna direita: texto e checklist -->
+        <div class="sobre-text" data-reveal="right">
+          <span class="section-tag">Sobre a Empresa</span>
+          <h2 class="section-title" style="margin-bottom:16px">
+            Mais de uma década de <span class="gradient-text">confiança</span>
+          </h2>
+          <p>A <strong>WG Locação</strong> nasceu para oferecer soluções completas e acessíveis para a construção civil. Atendemos obras residenciais, comerciais e industriais em toda a Grande São Paulo.</p>
+          <p>Nossa missão é garantir que cada cliente tenha o equipamento certo, no momento certo, com suporte técnico dedicado.</p>
+          <div class="sobre-checks">
+            <div class="sobre-check">
+              <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              Mais de 10 anos de experiência comprovada
+            </div>
+            <div class="sobre-check">
+              <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              Equipamentos premium: DeWalt, Bosch, Makita e CSM
+            </div>
+            <div class="sobre-check">
+              <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              Frota própria para entrega e retirada rápida
+            </div>
+            <div class="sobre-check">
+              <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              Toda a Grande São Paulo atendida
+            </div>
+          </div>
+          <a href="https://wa.me/5511980797832" target="_blank" rel="noopener noreferrer" class="btn btn-blue">
+            Fale com a gente
+            <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CORTES E FUROS — Seção com fundo azul escuro
+       ============================================================ -->
+  <section id="furos">
+    <div class="container">
+      <div class="furos-grid">
+
+        <!-- Coluna esquerda: texto e lista de aplicações -->
+        <div class="furos-text" data-reveal="left">
+          <span class="section-tag">Cortes e Furos Diamantados</span>
+          <h2 class="section-title">Precisão cirúrgica em concreto armado</h2>
+          <p>Utilizamos <strong style="color:#fff">perfuratriz elétrica com broca tubular diamantada</strong> para furos de grandes diâmetros com mínima vibração e acabamento impecável.</p>
+          <div class="furos-checks">
+            <div class="furos-check">
+              <svg class="furos-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              Passagem de Conduítes e Elétrica
+            </div>
+            <div class="furos-check">
+              <svg class="furos-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              Tubulações e Hidráulica
+            </div>
+            <div class="furos-check">
+              <svg class="furos-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              Instalação de Ar Condicionado
+            </div>
+            <div class="furos-check">
+              <svg class="furos-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              Abertura em Vigas e Colunas de Concreto
+            </div>
+            <div class="furos-check">
+              <svg class="furos-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              Cortes Diamantados com Acabamento Perfeito
+            </div>
+          </div>
+          <a href="https://wa.me/5511980797832?text=Ol%C3%A1!%20Interesse%20em%20cortes%20e%20furos%20em%20concreto." target="_blank" rel="noopener noreferrer" class="btn btn-amber">
+            Solicitar Orçamento
+            <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <!-- Coluna direita: imagem com badge de vidro -->
+        <div class="furos-img" data-reveal="right">
+          <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=800&q=80" alt="Furo diamantado em concreto" loading="lazy"/>
+          <div class="furos-glass-badge">⚙ Tecnologia Diamantada</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PARCEIROS — Logos textuais dos fornecedores
+       ============================================================ -->
+  <section id="parceiros">
+    <div class="container">
+      <p class="parceiros-label">Parceiros e fornecedores oficiais</p>
+      <div class="parceiros-list">
+        <span class="parceiro" data-reveal data-delay="0">DeWalt</span>
+        <span class="parceiro" data-reveal data-delay="100">CSM</span>
+        <span class="parceiro" data-reveal data-delay="200">Bosch</span>
+        <span class="parceiro" data-reveal data-delay="300">Makita</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FORMULÁRIO — Orçamento com validação via formulario.js
+       ============================================================ -->
+  <section id="orcamento">
+    <div class="container">
+      <div class="form-header" data-reveal>
+        <span class="section-tag">Contato</span>
+        <h2 class="section-title" style="color:#fff">Solicite seu Orçamento</h2>
+        <p>Resposta em até 30 minutos no horário comercial.</p>
+      </div>
+
+      <div class="form-box" data-reveal>
+
+        <!-- Mensagem exibida após envio bem-sucedido -->
+        <div id="form-success" class="form-success">
+          <svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          <h3>Orçamento enviado!</h3>
+          <p>Entraremos em contato em breve. Obrigado!</p>
+          <a href="https://wa.me/5511980797832" target="_blank" rel="noopener noreferrer" class="btn btn-wa" style="margin-top:20px;display:inline-flex">
+            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.123.553 4.116 1.522 5.847L.057 23.882a.5.5 0 00.606.63l6.208-1.628A11.93 11.93 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.8 9.8 0 01-5.001-1.369l-.36-.214-3.683.966.984-3.595-.234-.37A9.818 9.818 0 1112 21.818z"/></svg>
+            Falar pelo WhatsApp
+          </a>
+        </div>
+
+        <!-- Formulário de contato -->
+        <form id="form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="f-nome">Nome *</label>
+              <input type="text" id="f-nome" placeholder="Seu nome completo"/>
+              <span class="form-error" id="e-nome">Campo obrigatório</span>
+            </div>
+            <div class="form-group">
+              <label for="f-tel">WhatsApp *</label>
+              <input type="tel" id="f-tel" placeholder="(11) 00000-0000"/>
+              <span class="form-error" id="e-tel">Campo obrigatório</span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="f-servico">Serviço desejado *</label>
+            <select id="f-servico">
+              <option value="">Selecione...</option>
+              <option value="tapumes">Tapumes Metálicos</option>
+              <option value="cortes">Cortes e Furos em Concreto</option>
+              <option value="locacao">Locação de Equipamentos</option>
+              <option value="outros">Outros</option>
+            </select>
+            <span class="form-error" id="e-servico">Selecione um serviço</span>
+          </div>
+          <div class="form-group">
+            <label for="f-msg">Mensagem</label>
+            <textarea id="f-msg" rows="4" placeholder="Descreva brevemente o que precisa..."></textarea>
+          </div>
+          <button type="submit" class="form-submit">
+            <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            Enviar Solicitação de Orçamento
+          </button>
+        </form>
+
+        <!-- Alternativa: link direto para WhatsApp -->
+        <div class="form-wa">
+          <p>Prefere falar diretamente?</p>
+          <a href="https://wa.me/5511980797832?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener noreferrer" class="btn btn-wa">
+            <svg width="17" height="17" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.123.553 4.116 1.522 5.847L.057 23.882a.5.5 0 00.606.63l6.208-1.628A11.93 11.93 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.8 9.8 0 01-5.001-1.369l-.36-.214-3.683.966.984-3.595-.234-.37A9.818 9.818 0 1112 21.818z"/></svg>
+            Chamar no WhatsApp agora
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER — Rodapé com 3 colunas
+       ============================================================ -->
+  <footer>
+    <div class="container">
+      <div class="footer-main">
+
+        <!-- Coluna 1: marca + descrição + redes sociais -->
+        <div class="footer-brand">
+          <div class="logo">
+            <div class="logo-badge">WG</div>
+            <span class="logo-name" style="color:#fff">WG Locação</span>
+          </div>
+          <p>Há mais de 10 anos fornecendo soluções em locação de máquinas, tapumes metálicos e cortes diamantados para a construção civil em toda a Grande São Paulo.</p>
+          <div class="footer-socials">
+            <a href="https://facebook.com/WGLocacao" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Facebook">
+              <svg viewBox="0 0 24 24"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.97h-1.514c-1.491 0-1.956.93-1.956 1.886v2.277h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/></svg>
+            </a>
+            <a href="https://instagram.com/wglocacaomaquinasequipamentos" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram">
+              <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="https://wa.me/5511980797832" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.123.553 4.116 1.522 5.847L.057 23.882a.5.5 0 00.606.63l6.208-1.628A11.93 11.93 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.8 9.8 0 01-5.001-1.369l-.36-.214-3.683.966.984-3.595-.234-.37A9.818 9.818 0 1112 21.818z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Coluna 2: links de navegação -->
+        <div class="footer-nav">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="#">Início</a></li>
+            <li><a href="#sobre">Sobre a Empresa</a></li>
+            <li><a href="#services">Serviços</a></li>
+            <li><a href="#equipamentos">Equipamentos</a></li>
+            <li><a href="#furos">Cortes e Furos Diamantados</a></li>
+            <li><a href="#orcamento">Fale Conosco</a></li>
+          </ul>
+        </div>
+
+        <!-- Coluna 3: informações de contato -->
+        <div class="footer-contact">
+          <h4>Contato</h4>
+          <ul>
+            <li>
+              <svg class="fc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Estr. São Francisco, 1224 — Taboão da Serra, SP</span>
+            </li>
+            <li>
+              <svg class="fc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+              <a href="tel:+551147867691">(11) 4786-7691</a>
+            </li>
+            <li>
+              <svg class="fc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+              <a href="https://wa.me/5511980797832" target="_blank" rel="noopener noreferrer">(11) 98079-7832</a>
+            </li>
+            <li>
+              <svg class="fc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <a href="mailto:atendimento@wglocacao.com.br">atendimento@wglocacao.com.br</a>
+            </li>
+            <li>
+              <svg class="fc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <span>Seg–Sex: 8h–18h &bull; Sáb: 8h–12h</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+    <div class="footer-bar">
+      <div class="container">
+        © <span id="year"></span> WG Locação de Máquinas e Equipamentos. Todos os direitos reservados.
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       BOTÃO WHATSAPP FLUTUANTE — aparece após 300px de scroll
+       ============================================================ -->
+  <a id="wa-float" href="https://wa.me/5511980797832?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener noreferrer" aria-label="Fale pelo WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.123.553 4.116 1.522 5.847L.057 23.882a.5.5 0 00.606.63l6.208-1.628A11.93 11.93 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.8 9.8 0 01-5.001-1.369l-.36-.214-3.683.966.984-3.595-.234-.37A9.818 9.818 0 1112 21.818z"/></svg>
+    WhatsApp
+  </a>
+
+  <!-- ============================================================
+       SCRIPTS — carregados no final do body (após o HTML)
+       Ordem importa: dados.js antes dos scripts que dependem dele
+       ============================================================ -->
+  <script src="assets/js/dados.js"></script>       <!-- Lista de equipamentos -->
+  <script src="assets/js/menu.js"></script>         <!-- Header, hambúrguer, WA float -->
+  <script src="assets/js/hero.js"></script>          <!-- Rotação de palavras -->
+  <script src="assets/js/animacoes.js"></script>    <!-- Scroll reveal e contadores -->
+  <script src="assets/js/modal.js"></script>         <!-- Modal "Saiba mais" -->
+  <script src="assets/js/equipamentos.js"></script> <!-- Cards e "Ver todos" -->
+  <script src="assets/js/formulario.js"></script>   <!-- Validação do formulário -->
+
+</body>
+</html>
